@@ -1,0 +1,61 @@
+/* ─── Opportunities Page Styles ─────────────────────── */
+
+.opportunities-page {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: linear-gradient(145deg, #edf3fb, #dbe6f3);
+  border-radius: 18px;
+  margin-bottom: var(--space-xl);
+  width: fit-content;
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  box-shadow: var(--shadow-clay-sm);
+}
+
+.filter-tab {
+  position: relative;
+  padding: 10px 20px;
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+  color: #5f738d;
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.filter-tab:hover {
+  color: #23354e;
+  background: rgba(255, 255, 255, 0.52);
+}
+
+.filter-tab.active {
+  background: linear-gradient(145deg, #3e8bf5, #2d75e1);
+  color: #f7fbff;
+  box-shadow: 0 10px 18px rgba(47, 125, 244, 0.3);
+}
+
+.opp-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: var(--space-lg);
+}
+
+@media (max-width: 768px) {
+  .filter-tabs {
+    width: 100%;
+    overflow-x: auto;
+  }
+  .opp-list {
+    grid-template-columns: 1fr;
+  }
+}

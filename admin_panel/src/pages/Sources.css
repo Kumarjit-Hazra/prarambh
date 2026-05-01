@@ -1,0 +1,53 @@
+/* ─── Sources Page Styles ───────────────────────────── */
+
+.sources-page {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.add-source-form {
+  margin-bottom: var(--space-xl);
+  border-radius: 22px;
+}
+
+.form-title {
+  font-size: var(--font-size-lg);
+  font-weight: 800;
+  color: #24354e;
+  margin-bottom: var(--space-lg);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: #617692;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.source-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: var(--space-lg);
+}
+
+@media (max-width: 768px) {
+  .source-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

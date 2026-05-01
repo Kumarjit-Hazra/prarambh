@@ -1,0 +1,112 @@
+{
+  "sources": [
+    {
+      "id": "src_upsc_001",
+      "url": "https://upsc.gov.in/examinations/active-examinations",
+      "scraperType": "upsc",
+      "name": "UPSC Active Examinations",
+      "category": "UPSC",
+      "state": "All India",
+      "lastHash": "",
+      "lastChecked": null,
+      "status": "active",
+      "errorCount": 0,
+      "createdAt": "2026-04-19T00:00:00Z"
+    },
+    {
+      "id": "src_ssc_001",
+      "url": "https://ssc.nic.in/Portal/LatestNews",
+      "scraperType": "ssc",
+      "name": "SSC Latest Notifications",
+      "category": "SSC",
+      "state": "All India",
+      "lastHash": "",
+      "lastChecked": null,
+      "status": "active",
+      "errorCount": 0,
+      "createdAt": "2026-04-19T00:00:00Z"
+    },
+    {
+      "id": "src_ibps_001",
+      "url": "https://www.ibps.in/",
+      "scraperType": "generic",
+      "name": "IBPS Banking Notifications",
+      "category": "Banking",
+      "state": "All India",
+      "lastHash": "",
+      "lastChecked": null,
+      "status": "active",
+      "errorCount": 0,
+      "createdAt": "2026-04-19T00:00:00Z"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "opp_001",
+      "title": "UPSC Civil Services Examination (CSE) 2026 – Notification Released",
+      "officialUrl": "https://www.upsc.gov.in/examinations/cse-2026",
+      "postedDate": "2026-04-15",
+      "category": "UPSC",
+      "state": "All India",
+      "uniqueId": "a3f2b8c9d4e5123456789abcdef01234",
+      "sourceId": "src_upsc_001",
+      "verified": "verified",
+      "verifiedAt": "2026-04-15T10:30:00Z",
+      "createdAt": "2026-04-15T08:00:00Z"
+    },
+    {
+      "id": "opp_002",
+      "title": "SSC Combined Higher Secondary Level (CHSL) 2026",
+      "officialUrl": "https://ssc.nic.in/Portal/chsl-2026",
+      "postedDate": "2026-04-12",
+      "category": "SSC",
+      "state": "All India",
+      "uniqueId": "b7d1e4f2a9c3987654321fedcba09876",
+      "sourceId": "src_ssc_001",
+      "verified": "unverified",
+      "verifiedAt": null,
+      "createdAt": "2026-04-12T14:00:00Z"
+    },
+    {
+      "id": "opp_003",
+      "title": "IBPS PO/MT-XIII Recruitment 2026 – Apply Online",
+      "officialUrl": "https://www.ibps.in/po-mt-xiii-2026",
+      "postedDate": "2026-04-10",
+      "category": "Banking",
+      "state": "All India",
+      "uniqueId": "c9e3a1b7d5f4765432109876abcdef54",
+      "sourceId": "src_ibps_001",
+      "verified": "verified",
+      "verifiedAt": "2026-04-10T16:00:00Z",
+      "createdAt": "2026-04-10T12:00:00Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "user_001",
+      "name": "Rahul Sharma",
+      "email": "rahul@example.com",
+      "preferences": {
+        "categories": ["UPSC", "SSC"],
+        "states": ["All India"]
+      },
+      "fcmToken": "fmc_token_sample_abc123",
+      "notificationsEnabled": true,
+      "createdAt": "2026-03-01T00:00:00Z",
+      "updatedAt": "2026-04-01T00:00:00Z"
+    },
+    {
+      "id": "user_002",
+      "name": "Priya Patel",
+      "email": "priya@example.com",
+      "preferences": {
+        "categories": ["Banking", "SSC"],
+        "states": ["All India", "Gujarat"]
+      },
+      "fcmToken": "fmc_token_sample_def456",
+      "notificationsEnabled": true,
+      "createdAt": "2026-03-15T00:00:00Z",
+      "updatedAt": "2026-04-05T00:00:00Z"
+    }
+  ]
+}

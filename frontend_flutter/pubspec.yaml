@@ -1,0 +1,27 @@
+name: prarambh_app
+description: Prarambh – Real-time Government Opportunity Intelligence Platform
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  firebase_core: ^2.25.0
+  firebase_messaging: ^14.7.0
+  shared_preferences: ^2.2.0
+  cupertino_icons: ^1.0.6
+  google_fonts: ^8.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

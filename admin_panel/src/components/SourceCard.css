@@ -1,0 +1,65 @@
+/* ─── SourceCard Styles ─────────────────────────────── */
+
+.source-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  border-radius: 22px;
+  background: linear-gradient(145deg, #eef3fb, #dce6f3);
+}
+
+.src-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.src-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.src-name {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: #21334d;
+  margin-bottom: 4px;
+}
+
+.src-url {
+  font-size: var(--font-size-xs);
+  color: #627892;
+  word-break: break-all;
+  transition: color var(--transition-fast);
+  font-weight: 600;
+}
+
+.src-url:hover {
+  color: var(--accent-primary);
+}
+
+.src-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.src-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.src-detail {
+  font-size: var(--font-size-xs);
+  color: #627892;
+  font-weight: 600;
+}
+
+.src-actions {
+  display: flex;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid rgba(118, 138, 164, 0.2);
+}
